@@ -33,7 +33,7 @@
 #cvSection("Professional Experience")
 
 #cvEntry(
-  title: [Master Thesis – Platform / DevOps #thesis-link],
+  title: [Master Thesis – Software Engineering & DevOps #thesis-link],
   society: [CeCoTePe #h(8pt) #entry-tags(("CI/CD", "Docker", "Keycloak"))],
   date: [2025 - 2026],
   location: [Seraing, BE],

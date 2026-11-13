@@ -33,7 +33,7 @@
 #cvSection("Expérience Professionnelle")
 
 #cvEntry(
-  title: [Mémoire de Master – Plateforme / DevOps #thesis-link],
+  title: [Mémoire de Master – Architecture Logicielle & DevOps #thesis-link],
   society: [CeCoTePe #h(8pt) #entry-tags(("CI/CD", "Docker", "Keycloak"))],
   date: [2025 - 2026],
   location: [Seraing, BE],
