@@ -33,33 +33,35 @@
 #cvSection("Professional Experience")
 
 #cvEntry(
-  title: [Master Thesis – Software Engineering & DevOps #thesis-link],
-  society: [CeCoTePe #h(8pt) #entry-tags(("CI/CD", "Docker", "Keycloak"))],
-  date: [2025 - 2026],
+  title: [Master's Thesis – Software Engineering & DevOps #thesis-link],
+  society: [CeCoTePe (Research Centre) #h(8pt) #entry-tags(("CI/CD", "Docker", "Kubernetes"))],
+  date: [2025 – 2026],
   location: [Seraing, BE],
   description: list(
-    [Sustaining a research project through open source: refactoring, CI and collaborative governance.],
-    [CI/CD with GitHub Actions, Dockerized build, tests, CodeQL/Cosign; monorepo + DevContainers; Compose vs K8s + Keycloak contributions.],
+    [Took over maintenance of an open-source platform for managing energy communities, refactored legacy code and helped shape its architecture.],
+    [Built a CI/CD pipeline with GitHub Actions and Docker to automate tests, CodeQL security scans and artifact signing with Cosign.],
+    [Wrote scripts to deploy or update all servers with one command. Configured Keycloak and compared Docker Compose with Kubernetes for deployment.],
   ),
 )
 
 #cvEntry(
   title: [Infrastructure Automation Intern],
   society: [Nodeum #h(8pt) #entry-tags(("Ansible", "HashiCorp Vault", "Prometheus"))],
-  date: [2022 - 2023],
+  date: [2022 – 2023],
   location: [Liège, BE],
   description: list(
-    [Secured SSH distribution with HashiCorp Vault + Ansible automation.],
-    [Refactored web panel and integrated Prometheus time-series monitoring.],
+    [Used Ansible to automate SSH certificate authentication across roughly 10 test nodes, with HashiCorp Vault as the certificate authority.],
+    [Refactored a legacy Ruby on Rails administration interface and integrated Prometheus for time-series monitoring.],
   ),
 )
 
 #cvEntry(
-  title: [Student Jobs – IT & Service],
-  society: [Various employers #h(8pt) #entry-tags(("OVH", "WordPress", "Self-Hosted", "Static Website"))],
-  date: [2014 - 2026],
+  title: [IT Support & Cloud Administration],
+  society: [Student jobs with various employers #h(8pt) #entry-tags(("OVH", "DNS", "WordPress"))],
+  date: [2014 – 2026],
   location: [Liège, BE],
   description: list(
-    [Cloud takeover for a small company on OVH: replaced unmaintained legacy infrastructure with a static website and open-source internal tools (DNS, mail, self-hosted services); WordPress cloud, PC build/repair.],
+    [Took over a small business’s OVH infrastructure after about five years without maintenance. Replaced the legacy site with a static website, set up open-source tools for DNS and email, and established maintenance procedures.],
+    [Managed WordPress hosting and built and repaired PCs.],
   ),
 )

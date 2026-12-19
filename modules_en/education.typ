@@ -32,23 +32,22 @@
 #cvSection("Education")
 
 #cvEntry(
-  title: [Master's in Industrial Engineering – Computer Science Orientation #diploma-link],
+  title: [Master’s in Industrial Engineering – Computer Science #diploma-link],
   society: [Haute École de la Province de Liège #h(8pt) #entry-tags(("IoT", "AI", "DevOps", "Networks"))],
-  date: [2023 - 2026],
+  date: [2023 – 2026],
   location: [Belgium],
   description: list(
-    [Thesis: Sustaining a research project through open source – refactoring, CI and collaborative governance (CeCoTePe, 2026).],
+    [Graduated with distinction in September 2026.],
     [Courses: IoT #hBar() Artificial Intelligence #hBar() SQL/NoSQL Databases #hBar() Networks (CCNA/CCNP/Security/Wireless) #hBar() Software Engineering #hBar() Software Testing & Quality #hBar() DevOps (Docker, Kubernetes, Linux) #hBar() Big Data],
   ),
 )
 
 #cvEntry(
-    title: [Bachelor's in Industrial Engineering Sciences],
+  title: [Bachelor’s in Industrial Engineering Sciences],
   society: [Haute École de la Province de Liège #h(8pt) #entry-tags(("Mathematics", "Mechanics", "Electronics"))],
-  date: [2018 - 2023],
+  date: [2018 – 2023],
   location: [Belgium],
   description: list(
-    [Internship: Infrastructure automation at Nodeum – see Professional Experience.],
     [Courses: Mathematics #hBar() Mechanics (Kinematics, Dynamics, Fluids) #hBar() 3D Modeling #hBar() Electricity #hBar() Electronics],
   ),
 )
@@ -56,7 +55,7 @@
 #cvEntry(
   title: [Bachelor's in Management Sciences],
   society: [HEC ULiège #h(8pt) #entry-tags(("Basic Finance", "Accounting"))],
-  date: [2016 - 2018],
+  date: [2016 – 2018],
   location: [Belgium],
   description: list(
     [Foundation in accounting, economics, team management – reoriented to engineering.],

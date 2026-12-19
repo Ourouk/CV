@@ -32,32 +32,31 @@
 #cvSection("Formation")
 
 #cvEntry(
-  title: [Master Ingénieur Industriel – Orientation Informatique #diploma-link],
+  title: [Master en sciences de l’ingénieur industriel – Orientation informatique #diploma-link],
   society: [Haute École de la Province de Liège #h(8pt) #entry-tags(("IoT", "IA", "DevOps", "Réseaux"))],
-  date: [2023 - 2026],
+  date: [2023 – 2026],
   location: [Belgique],
   description: list(
-    [Thèse : Pérennisation d'un projet de recherche grâce à l'open source – restructuration, CI et gouvernance collaborative (CeCoTePe, 2026).],
-    [Cours : IoT #hBar() Intelligence Artificielle #hBar() Bases de données SQL/NoSQL #hBar() Réseaux (CCNA/CCNP/Sécurité/Wireless) #hBar() Génie Logiciel #hBar() Tests & Qualité Logicielle #hBar() DevOps (Docker, Kubernetes, Linux) #hBar() Big Data],
+    [Diplôme obtenu avec distinction en septembre 2026.],
+    [Cours : IoT #hBar() Intelligence artificielle #hBar() Bases de données SQL/NoSQL #hBar() Réseaux (CCNA, CCNP, sécurité, sans-fil) #hBar() Génie logiciel #hBar() Tests et qualité logicielle #hBar() DevOps (Docker, Kubernetes, Linux) #hBar() Big data],
   ),
 )
 
 #cvEntry(
-    title: [Bachelier en Sciences de l'Ingénieur Industriel],
+  title: [Bachelier en sciences de l’ingénieur industriel],
   society: [Haute École de la Province de Liège #h(8pt) #entry-tags(("Mathématiques", "Mécanique", "Électronique"))],
-  date: [2018 - 2023],
+  date: [2018 – 2023],
   location: [Belgique],
   description: list(
-    [Stage : Automatisation d'infrastructure chez Nodeum – voir Expérience Professionnelle.],
-    [Cours : Mathématiques #hBar() Mécanique (Cinématique, Dynamique, Fluides) #hBar() Modélisation 3D #hBar() Électricité #hBar() Électronique],
+    [Cours : Mathématiques #hBar() Mécanique (cinématique, dynamique, fluides) #hBar() Modélisation 3D #hBar() Électricité #hBar() Électronique],
   ),
 )
-  #cvEntry(
-  title: [Bachelier en Sciences de Gestion],
-  society: [HEC Uliège #h(8pt) #entry-tags(("Finance de base", "Comptabilité"))],
-  date: [2016 - 2018],
+#cvEntry(
+  title: [Bachelier en sciences de gestion],
+  society: [HEC ULiège #h(8pt) #entry-tags(("Finance", "Comptabilité"))],
+  date: [2016 – 2018],
   location: [Belgique],
   description: list(
-    [Bases en comptabilité, économie, gestion d'équipe – réorientation vers l'ingénierie.],
+    [Bases en comptabilité, en économie et en gestion d’équipe avant une réorientation vers l’ingénierie.],
   ),
 )

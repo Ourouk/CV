@@ -40,8 +40,8 @@ language = "en"
     inject_ai_prompt = false
 
     # Decide if you want to inject keywords or not
-    inject_keywords = true
-    injected_keywords_list = ["Linux", "Docker", "Python", "SQL", "Data Analysis", "Cloud", "Ansible", "CI/CD", "Networks", "OVH"]
+    inject_keywords = false
+    injected_keywords_list = []
 
 [personal]
     first_name = "Andrea"
@@ -54,26 +54,16 @@ language = "en"
         phone = "+32 494 35 64 48"
         email = "spelgattiandrea@ourouk.be"
         linkedin = "ourouk"
-        # gitlab = "mintyfrankie"
-        #homepage = "ourouk.be"
-        # orcid = "0000-0000-0000-0000"
-        # researchgate = "John-Doe"
-        # extraInfo = "I am a cool kid"
-        #[personal.info.custom-1]
-        #    image = "" # Example: image("./path/to/image.png")
-         #   awesomeIcon = "graduation-cap" # Example: "graduation-cap" see # https://typst.app/universe/package/fontawesome/
-         #   text = "PhD"
-          #  link = "https://www.example.com"
 
 # add a new section if you want to include the language of your choice
 # i.e. [[lang.ru]]
 # each section must contains the following fields
 [lang.en]
-    header_quote = "Industrial Engineer in Computer Science — Graduated Sept 2026 with distinction, available immediately"
+    header_quote = "DevOps / Cloud Engineer — Available immediately"
     cv_footer = "Curriculum vitae"
     letter_footer = "Cover letter"
 
 [lang.fr]
-    header_quote = "Ingénieur Industriel en Informatique — Diplômé sept. 2026 avec distinction, disponible immédiatement"
-    cv_footer = "Résumé"
+    header_quote = "Ingénieur DevOps / Cloud — Disponible immédiatement"
+    cv_footer = "Curriculum vitae"
     letter_footer = "Lettre de motivation"

@@ -30,36 +30,38 @@
 )
 
 
-#cvSection("Expérience Professionnelle")
+#cvSection("Expérience professionnelle")
 
 #cvEntry(
-  title: [Mémoire de Master – Architecture Logicielle & DevOps #thesis-link],
-  society: [CeCoTePe #h(8pt) #entry-tags(("CI/CD", "Docker", "Keycloak"))],
-  date: [2025 - 2026],
+  title: [Travail de fin d’études – Génie logiciel et DevOps #thesis-link],
+  society: [CeCoTePe (centre de recherche) #h(8pt) #entry-tags(("CI/CD", "Docker", "Kubernetes"))],
+  date: [2025 – 2026],
   location: [Seraing, BE],
   description: list(
-    [Pérennisation d'un projet de recherche via l'open source : restructuration, CI et gouvernance collaborative.],
-    [CI/CD avec GitHub Actions, build dockerisé, tests, CodeQL/Cosign ; monorepo + DevContainers ; Compose vs K8s + contributions Keycloak.],
+    [Reprise d’une plateforme open source de gestion de communautés d’énergie : maintenance, refactorisation et choix d’architecture.],
+    [Création d’une chaîne CI/CD avec GitHub Actions et Docker : tests automatisés, analyse de sécurité (CodeQL) et signature des artefacts (Cosign).],
+    [Scripts de déploiement et de mise à jour de tous les serveurs en une commande. Configuration de Keycloak et comparaison de Docker Compose et Kubernetes.],
   ),
 )
 
 #cvEntry(
-  title: [Stagiaire Automatisation Infrastructure],
+  title: [Stage – Automatisation des infrastructures],
   society: [Nodeum #h(8pt) #entry-tags(("Ansible", "HashiCorp Vault", "Prometheus"))],
-  date: [2022 - 2023],
+  date: [2022 – 2023],
   location: [Liège, BE],
   description: list(
-    [Sécurisation SSH avec HashiCorp Vault + automatisation Ansible.],
-    [Refactoring panneau web et monitoring Prometheus time-series.],
+    [Déploiement automatisé de l’authentification SSH par certificat avec Ansible sur une dizaine de machines de test, avec HashiCorp Vault comme autorité de certification.],
+    [Refonte d’une interface d’administration Ruby on Rails et intégration de Prometheus pour le suivi des métriques.],
   ),
 )
 
 #cvEntry(
-  title: [Jobs Étudiants – IT & Services],
-  society: [Employeurs divers #h(8pt) #entry-tags(("OVH", "WordPress", "Auto-hébergé", "Site statique"))],
-  date: [2014 - 2026],
+  title: [Support informatique et administration cloud],
+  society: [Jobs étudiants auprès de plusieurs employeurs #h(8pt) #entry-tags(("OVH", "DNS", "WordPress"))],
+  date: [2014 – 2026],
   location: [Liège, BE],
   description: list(
-    [Reprise cloud d'une PME sur OVH : infrastructure legacy non maintenue remplacée par un site statique et des outils internes open source (DNS, mail, auto-hébergé) ; WordPress cloud, montage PC.],
+    [Reprise de l’infrastructure OVH d’une PME après environ cinq ans sans maintenance. Remplacement du site existant par un site statique, déploiement d’outils open source pour le DNS et la messagerie et mise en place de procédures de maintenance.],
+    [Gestion de l’hébergement de sites WordPress, montage et réparation de PC.],
   ),
 )

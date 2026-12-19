@@ -7,28 +7,28 @@
 #cvSection("Skills")
 
 #cvSkill(
+  type: [DevOps],
+  info: [Git #hBar() GitHub Actions #hBar() Docker #hBar() Docker Compose #hBar() Kubernetes #hBar() Ansible #hBar() Linux (Debian/RHEL) #hBar() Prometheus],
+)
+
+#cvSkill(
+  type: [Cloud & Identity],
+  info: [OVH #hBar() Scaleway #hBar() AWS Academy (Cloud Foundations / Cloud Architecting) #hBar() Keycloak #hBar() HashiCorp Vault],
+)
+
+#cvSkill(
   type: [Languages],
   info: [French (Native) #hBar() #link("https://github.com/Ourouk/CV/blob/main/assets/certification_anglais.jpg")[English (C1 – Certified, Altissia 2025)]],
 )
 
 #cvSkill(
   type: [Programming],
-  info: [Python #hBar() Java #hBar() C\# #hBar() C/C++ #hBar() Rust #hBar() OpenCV #hBar() Flask with OpenAPI],
+  info: [Python #hBar() Rust #hBar() Bash/Shell #hBar() SQL #hBar() Java #hBar() C\# #hBar() C/C++ #hBar() OpenCV #hBar() Flask with OpenAPI],
 )
 
 #cvSkill(
-  type: [AI & Algorithms],
-  info: [Single-layer/multilayer Perceptron #hBar() Genetic Algorithms #hBar() NEAT (NeuroEvolution of Augmenting Topologies)],
-)
-
-#cvSkill(
-  type: [DevOps & Cloud],
-  info: [GitHub Actions #hBar() Docker #hBar() Docker Compose #hBar() Kubernetes #hBar() Ansible #hBar() Linux],
-)
-
-#cvSkill(
-  type: [Cloud & Identity],
-  info: [OVH #hBar() Scaleway #hBar() AWS (Cloud Foundations & Architecting) #hBar() Keycloak #hBar() HashiCorp Vault #hBar() Prometheus],
+  type: [ML Fundamentals],
+  info: [Perceptrons (single/multi-layer) #hBar() Genetic Algorithms #hBar() NEAT],
 )
 
 #cvSkill(

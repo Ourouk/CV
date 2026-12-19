@@ -7,32 +7,32 @@
 #cvSection("Compétences")
 
 #cvSkill(
+  type: [DevOps],
+  info: [Git #hBar() GitHub Actions #hBar() Docker #hBar() Docker Compose #hBar() Kubernetes #hBar() Ansible #hBar() Linux (Debian/RHEL) #hBar() Prometheus],
+)
+
+#cvSkill(
+  type: [Cloud et identités],
+  info: [OVH #hBar() Scaleway #hBar() AWS Academy (Cloud Foundations / Cloud Architecting) #hBar() Keycloak #hBar() HashiCorp Vault],
+)
+
+#cvSkill(
   type: [Langues],
-  info: [Français (Natif) #hBar() #link("https://github.com/Ourouk/CV/blob/main/assets/certification_anglais.jpg")[Anglais (C1 – Certifié, Altissia 2025)]],
+  info: [Français (langue maternelle) #hBar() #link("https://github.com/Ourouk/CV/blob/main/assets/certification_anglais.jpg")[Anglais (C1 certifié par Altissia en 2025)]],
 )
 
 #cvSkill(
   type: [Programmation],
-  info: [Python #hBar() Java #hBar() C\# #hBar() C/C++ #hBar() Rust #hBar() OpenCV #hBar() Flask avec OpenAPI],
+  info: [Python #hBar() Rust #hBar() Bash/Shell #hBar() SQL #hBar() Java #hBar() C\# #hBar() C/C++ #hBar() OpenCV #hBar() Flask avec OpenAPI],
 )
 
 #cvSkill(
-  type: [IA & Algorithmes],
-  info: [Perceptron mono/multicouche #hBar() Algorithmes génétiques #hBar() NEAT (NeuroEvolution of Augmenting Topologies)],
+  type: [Bases du ML],
+  info: [Perceptrons monocouches et multicouches #hBar() Algorithmes génétiques #hBar() NEAT],
 )
 
 #cvSkill(
-  type: [DevOps & Cloud],
-  info: [GitHub Actions #hBar() Docker #hBar() Docker Compose #hBar() Kubernetes #hBar() Ansible #hBar() Linux],
-)
-
-#cvSkill(
-  type: [Cloud & Identité],
-  info: [OVH #hBar() Scaleway #hBar() AWS (Cloud Foundations & Architecting) #hBar() Keycloak #hBar() HashiCorp Vault #hBar() Prometheus],
-)
-
-#cvSkill(
-  type: [IoT & Hardware],
+  type: [IoT et matériel],
   info: [Modélisation 3D #hBar() Arduino #hBar() MicroPython #hBar() Protocoles I2S/UART #hBar() LoRa #hBar() Raspberry Pi],
 )
 

@@ -26,15 +26,12 @@
 #cvSection("Projects")
 
 #cvEntry(
-  title: [Selected Engineering & Data Projects],
-  society: [#link("https://github.com/Ourouk")[github.com/Ourouk] #h(
-      8pt,
-    ) #entry-tags(("Python", "Rust", "MQTT"))],
-  date: [2024 - Present],
-  location: [Open Source],
+  title: [Selected Engineering Projects],
+  society: [#entry-tags(("Hybrid Cloud", "Rust", "MQTT"))],
+  date: [2024 – Present],
+  location: [],
   description: list(
-    [nostalgia-launcher (Python/PySide6): torrent-verified updater with isolated profiles, tests and cross-platform releases.],
-    [EcoArbiter (Rust/MQTT): energy time-series monitor with data analysis – 3-scenario allowance algorithm, YAML config, Docker Compose, benchmarks.],
-    [Self-hosted stack on OVH/Scaleway (Nextcloud, DNS/mail) + DevContainers + HEPL Typst template.],
+    [*Hybrid cloud infrastructure:* Built and operate a network of cloud and home servers hosting file storage, email and DNS services with open-source software.],
+    [*EcoArbiter (Rust/MQTT):* Redesigned a ULiège algorithm to share surplus electricity among nearby households and reduce long-distance power transfers. Implemented and benchmarked three allocation scenarios.],
   ),
 )
